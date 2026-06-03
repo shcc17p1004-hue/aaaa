@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.大三巴圖片{
+        margin: 50px -70px 0px 60px;
+        text-align: left;
+}
+.大三巴文字{
+    font-size: larger;
+    margin-left: 60px;
+    font-family: "Noto Serif TC", serif;
+    
+}
+.box{
+    display: flex;
+}
+.small{
+    width: 300px;
+    position: relative;
+    right: 55px;
+    top: 90px;
+    z-index: 998;
+}
+h1{
+    margin-left: 60px;
+    text-align: left;
+    font-family: "Noto Serif TC", serif;
+}
+.smallaa{
+    width: 500px;
+    position: relative;
+    left: 300px;
+    top: 100px;
+    z-index: 997;
+}
